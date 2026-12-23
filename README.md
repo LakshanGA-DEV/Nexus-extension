@@ -23,14 +23,6 @@ A local-first Chrome extension (Manifest V3) for managing tabs, research links a
 
 Cloud sync, accounts and AI features are **not implemented**.
 
-## How this was built: AI-assisted, human-directed
-
-I built this **with AI assistance**, and I want to be clear about who did what.
-
-- **Me:** the idea, the full specification (features, privacy rules, scope and quality gates), and the decisions along the way.
-- **Claude:** most of the code, tests and documentation, written from that specification.
-- **Still my job:** checking it by hand in Chrome, and understanding the code well enough to explain and extend it. I don't present it as code I wrote alone.
-
 ## Tech stack
 
 TypeScript, React, Tailwind CSS, Dexie (IndexedDB), Chrome Manifest V3, Vite. Tests: Vitest, React Testing Library, Playwright, axe.
