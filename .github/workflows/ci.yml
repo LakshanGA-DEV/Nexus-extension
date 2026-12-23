@@ -1,0 +1,42 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - name: Tools for the real keyboard and mouse test
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends xvfb xdotool openbox
+      - name: Browser tests
+        run: |
+          Xvfb :77 -screen 0 1280x900x24 &
+          sleep 2
+          DISPLAY=:77 openbox &
+          sleep 1
+          DISPLAY=:77 npm run test:e2e
+      - uses: actions/upload-artifact@v7
+        if: success()
+        with:
+          name: nexus-extension
+          path: dist
+          if-no-files-found: error

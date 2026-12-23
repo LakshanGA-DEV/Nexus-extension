@@ -1,0 +1,17 @@
+node_modules/
+dist/
+test-results/
+*.zip
+.env*
+*.log
+release/
+.DS_Store
+*.exe
+*.dll
+*.dmg
+*.msi
+*.pkg
+*.crx
+*.pem
+*.key
+*.p12
