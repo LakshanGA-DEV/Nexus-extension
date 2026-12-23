@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg: #0b0a14; --panel: #15131f; --raised: #1e1b2e; --line: #2f2b45;
+  --text: #eeecf8; --muted: #a9a5c2; --accent: #7c3aed; --accent-text: #c4b0ff; --cyan: #67e8f9; --danger: #fca5a5;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f5f4fb; --panel: #ffffff; --raised: #efedf8; --line: #d9d6e8;
+  --text: #17152a; --muted: #55516e; --accent: #6d28d9; --accent-text: #5b21b6; --cyan: #0e7490; --danger: #b91c1c;
+}
+@theme inline {
+  --color-bg: var(--bg); --color-panel: var(--panel); --color-raised: var(--raised); --color-line: var(--line);
+  --color-text: var(--text); --color-muted: var(--muted); --color-accent: var(--accent);
+  --color-accent-text: var(--accent-text); --color-cyan: var(--cyan); --color-danger: var(--danger);
+}
+body { background: var(--bg); color: var(--text); font: 14px/1.5 ui-sans-serif, system-ui, sans-serif; margin: 0; }
+body.popup { width: 370px; }
+:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+.orbit { background: radial-gradient(60rem 30rem at 90% -10%, rgb(124 58 237 / .16), transparent 60%), radial-gradient(40rem 20rem at 0% 110%, rgb(34 211 238 / .09), transparent 60%); }
+dialog { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 1rem; margin: auto; padding: 1.25rem; width: min(34rem, calc(100vw - 2rem)); }
+dialog::backdrop { background: rgb(0 0 0 / .6); }
+button, select, input[type="checkbox"], summary { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .5; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
