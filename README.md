@@ -6,6 +6,8 @@
 
 A local-first Chrome extension (Manifest V3) for managing tabs, research links and working sessions. No server, no account, no analytics, no AI service.
 
+**[See it in action](docs/store-assets)**: screenshots of the extension.
+
 ![NEXUS tab manager](docs/store-assets/draft-screenshot-2-tabs.png)
 
 **Status: 0.1.2, a tested release candidate. Not on the Chrome Web Store, and not yet checked by hand in branded Chrome or on macOS.** See [docs/RELEASE.md](docs/RELEASE.md).
