@@ -6,7 +6,7 @@
 
 A local-first Chrome extension (Manifest V3) for managing tabs, research links and working sessions. No server, no account, no analytics, no AI service.
 
-**[See it in action](docs/store-assets)**: screenshots of the extension.
+**[Live preview](https://nexus-preview-theta.vercel.app/)** (in the browser, with sample tabs) · **[See it in action](docs/store-assets)**: screenshots of the extension.
 
 ![NEXUS tab manager](docs/store-assets/draft-screenshot-2-tabs.png)
 
