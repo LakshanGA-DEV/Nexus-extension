@@ -12,6 +12,19 @@ A local-first Chrome extension (Manifest V3) for managing tabs, research links a
 
 **Status: 0.1.2, a tested release candidate. Not on the Chrome Web Store, and not yet checked by hand in branded Chrome or on macOS.** See [docs/RELEASE.md](docs/RELEASE.md).
 
+## Landing page
+
+Open [landing.html](landing.html) from this folder in your browser. It is not part of the extension package. Everything on it moves and can be tried out.
+
+![NEXUS landing page](docs/store-assets/landing-page.webp)
+
+<details>
+<summary>On a phone</summary>
+
+<img src="docs/store-assets/landing-page-phone.webp" alt="NEXUS landing page on a phone" width="300">
+
+</details>
+
 ## Features
 
 - Tab manager: search, sort, duplicates, inactive tabs, pin, group, move to a workspace, save to a collection, bulk close with confirmation, reopen recently closed
